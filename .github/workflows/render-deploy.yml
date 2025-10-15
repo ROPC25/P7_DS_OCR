@@ -28,13 +28,14 @@ jobs:
           python -m venv venv
           ./venv/bin/pip install --upgrade pip
           ./venv/bin/pip install jupyter nbconvert pytest
-          ./venv/bin/pip install -r API/requirements_api.txt
+          ./venv/bin/pip install -r Deployment/API/requirements_api.txt
+          ./venv/bin/pip install -r Deployment/DASHBOARD/requirements_dashboard.txt
 
       - name: Run integration tests (Notebook)
         run: |
-          echo "🧪 Running API tests from notebook..."
+          echo "Running API & Dashboard tests from notebook..."
           ./venv/bin/jupyter nbconvert --to notebook --execute Tests-Unitaires/Run_Test_API_Dashboard.ipynb --output test_results.ipynb
-          echo "✅ Notebook tests executed successfully."
+          echo "Notebook tests executed successfully."
 
   deploy_api:
     name: Deploy API to Render
