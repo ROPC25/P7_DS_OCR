@@ -1,0 +1,58 @@
+name: Test & Deploy API on Render
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  test:
+    name: Run tests
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: .
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.10.16'
+
+      - name: Install dependencies
+        run: |
+          python -m venv venv
+          ./venv/bin/pip install --upgrade pip
+          ./venv/bin/pip install jupyter nbconvert pytest
+          ./venv/bin/pip install -r Deployment/API/requirements_api.txt
+
+      - name: Run integration tests (Notebook)
+        run: |
+          echo "Running API tests from notebook..."
+          ./venv/bin/jupyter nbconvert --to notebook --execute Tests-Unitaires/Run_Test_API_Dashboard.ipynb --output test_results.ipynb
+          echo "Notebook tests executed successfully."
+      
+  deploy_api:
+    name: Deploy API to Render
+    runs-on: ubuntu-latest
+    needs: test
+    if: success()
+    defaults:
+      run:
+        working-directory: ./Deployment/API
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Deploy API Service via Webhook
+        env:
+          RENDER_DEPLOY_HOOK_API: ${{ secrets.RENDER_DEPLOY_HOOK_API }}
+        run: |
+          echo "Triggering Render API deploy via Webhook..."
+          curl -X POST $RENDER_DEPLOY_HOOK_API
+          echo "Deploy webhook triggered."
