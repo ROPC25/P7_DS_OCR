@@ -1,0 +1,15 @@
+artifact_uri: file:///home/riad/P7/exercice/Notebooks/mlruns/478681637823381059/8441ba798905440fa9491f91e85e38dc/artifacts
+end_time: 1760135259353
+entry_point_name: ''
+experiment_id: '478681637823381059'
+lifecycle_stage: active
+run_id: 8441ba798905440fa9491f91e85e38dc
+run_name: Balanced
+run_uuid: 8441ba798905440fa9491f91e85e38dc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760133948765
+status: 3
+tags: []
+user_id: riad

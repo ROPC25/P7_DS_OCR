@@ -1,0 +1,6 @@
+artifact_location: file:///home/riad/P7/exercice/Notebooks/mlruns/458536254851179338
+creation_time: 1760135260053
+experiment_id: '458536254851179338'
+last_update_time: 1760135260053
+lifecycle_stage: active
+name: LGBMClassifier

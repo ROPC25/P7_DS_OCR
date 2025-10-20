@@ -1,0 +1,15 @@
+artifact_uri: file:///home/riad/P7/exercice/Notebooks/mlruns/816356702263695084/b3f1aa5318d04a39971b28034e44e299/artifacts
+end_time: 1760131516085
+entry_point_name: ''
+experiment_id: '816356702263695084'
+lifecycle_stage: active
+run_id: b3f1aa5318d04a39971b28034e44e299
+run_name: Undersampling
+run_uuid: b3f1aa5318d04a39971b28034e44e299
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760131494506
+status: 3
+tags: []
+user_id: riad

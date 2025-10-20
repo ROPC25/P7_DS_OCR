@@ -1,0 +1,6 @@
+artifact_location: file:///home/riad/P7/exercice/Notebooks/mlruns/816356702263695084
+creation_time: 1760131493750
+experiment_id: '816356702263695084'
+last_update_time: 1760131493750
+lifecycle_stage: active
+name: Baseline_DummyClassifier

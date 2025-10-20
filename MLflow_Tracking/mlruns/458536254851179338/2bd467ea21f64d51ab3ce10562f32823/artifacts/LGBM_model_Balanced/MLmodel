@@ -1,0 +1,21 @@
+artifact_path: LGBM_model_Balanced
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.10.16
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.2
+mlflow_version: 2.22.0
+model_size_bytes: 758899
+model_uuid: 874875c8ca734f0585a050f905f52ec7
+prompts: null
+run_id: 2bd467ea21f64d51ab3ce10562f32823
+utc_time_created: '2025-10-11 00:05:33.048478'

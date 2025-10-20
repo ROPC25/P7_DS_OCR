@@ -1,0 +1,15 @@
+artifact_uri: file:///home/riad/P7/exercice/Notebooks/mlruns/816356702263695084/42593dc8cc45460dafb188de852038f4/artifacts
+end_time: 1760131522486
+entry_point_name: ''
+experiment_id: '816356702263695084'
+lifecycle_stage: active
+run_id: 42593dc8cc45460dafb188de852038f4
+run_name: Oversampling
+run_uuid: 42593dc8cc45460dafb188de852038f4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1760131516090
+status: 3
+tags: []
+user_id: riad

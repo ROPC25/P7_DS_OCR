@@ -1,0 +1,6 @@
+artifact_location: file:///home/riad/P7/exercice/Notebooks/mlruns/870435590088312906
+creation_time: 1760141139699
+experiment_id: '870435590088312906'
+last_update_time: 1760141139699
+lifecycle_stage: active
+name: LogisticRegressionClassifier

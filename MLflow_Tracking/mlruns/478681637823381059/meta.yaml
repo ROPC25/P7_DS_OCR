@@ -1,0 +1,6 @@
+artifact_location: file:///home/riad/P7/exercice/Notebooks/mlruns/478681637823381059
+creation_time: 1760131527369
+experiment_id: '478681637823381059'
+last_update_time: 1760131527369
+lifecycle_stage: active
+name: RandomForestClassifier
