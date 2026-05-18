@@ -22,7 +22,7 @@ cloudpickle==3.1.1
 colorlog==6.9.0
 comm @ file:///croot/comm_1709322850197/work
 contourpy==1.3.2
-cryptography==45.0.3
+cryptography==46.0.7
 cycler==0.12.1
 dacite==1.9.2
 databricks-sdk==0.53.0
@@ -98,7 +98,7 @@ matplotlib==3.10.0
 matplotlib-inline @ file:///opt/conda/conda-bld/matplotlib-inline_1662014470464/work
 mdurl==0.1.2
 mistune @ file:///croot/mistune_1741124011532/work
-mlflow==2.22.0
+mlflow==3.11.0rc1
 mlflow-skinny==2.22.0
 msgspec==0.19.0
 multidict==6.4.4
@@ -111,7 +111,7 @@ nbconvert @ file:///croot/nbconvert-meta_1741184653315/work
 nbformat @ file:///croot/nbformat_1728049424075/work
 nest-asyncio @ file:///croot/nest-asyncio_1708532673751/work
 networkx==3.4.2
-nltk==3.9.1
+nltk==3.9.4
 notebook @ file:///croot/notebook_1738159946465/work
 notebook_shim @ file:///croot/notebook-shim_1741707758683/work
 numba==0.61.0
@@ -130,7 +130,7 @@ parso @ file:///croot/parso_1733963305961/work
 patsy==1.0.1
 pexpect @ file:///tmp/build/80754af9/pexpect_1605563209008/work
 phik==0.12.4
-pillow==11.2.1
+pillow==12.2.0
 platformdirs @ file:///croot/platformdirs_1744273042065/work
 plotly==5.24.1
 pluggy==1.6.0
@@ -154,9 +154,9 @@ Pygments @ file:///croot/pygments_1744664109463/work
 pynndescent==0.5.13
 pyparsing==3.2.3
 PySocks @ file:///home/builder/ci_310/pysocks_1640793678128/work
-pytest==8.4.1
+pytest==9.0.3
 python-dateutil @ file:///croot/python-dateutil_1716495738603/work
-python-dotenv==1.1.0
+python-dotenv==1.2.2
 python-json-logger @ file:///croot/python-json-logger_1734370021104/work
 pytz==2025.2
 PyWavelets==1.8.0
@@ -204,7 +204,7 @@ typing-inspect==0.9.0
 typing-inspection==0.4.0
 typing_extensions @ file:///croot/typing_extensions_1734714854207/work
 tzdata==2025.2
-ujson==5.10.0
+ujson==5.12.1
 umap-learn==0.5.7
 urllib3 @ file:///croot/urllib3_1737133630106/work
 uuid6==2024.7.10
